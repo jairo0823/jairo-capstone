@@ -1,0 +1,48 @@
+# Sensitive Configuration Files
+config.php
+config.local.php
+config.production.php
+
+# Database Files
+*.sql
+database/
+
+# Composer
+composer.phar
+composer.lock
+vendor/
+
+# Uploaded Files (too large for GitHub)
+uploads/*/
+
+# Keep uploads folder structure but ignore contents
+!uploads/.gitkeep
+
+# Log Files
+*.log
+*.txt
+
+# IDE Files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+*.cache
+
+# PHPMailer zip
+phpmailer.zip
+
+# Instruction files (not needed in repo)
+UPLOAD_INSTRUCTIONS.txt
+add features
+features for printing reports
+payment features
+post announcement add features
